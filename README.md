@@ -1,6 +1,6 @@
 ![ArmA 1.74](https://img.shields.io/badge/ArmA%203-1.74-blue.svg) ![Exile 1.0.3+](https://img.shields.io/badge/Exile-1.0.3+%20Kohlrabi-yellowgreen.svg) ![Build Status](https://img.shields.io/badge/Custom%20Build-passing-38AA38.svg) 
 
-# Electrical
+# cannon
 ####NEW Disclaimer:
 This was created through research and testing in Arma 3
 I thank Bohemia for their WIKI and public Forums.
